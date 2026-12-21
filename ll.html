@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sathiya | My Portfolio</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(0,0,0,0.2);
+        }
+
+        header h2 {
+            color: #ffd700;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .home-content {
+            background: rgba(255,255,255,0.15);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .home h1 span {
+            color: #ffd700;
+        }
+
+        .home p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #ffd700;
+            color: #333;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #ffd700;
+        }
+
+        .about-box {
+            background: white;
+            color: #333;
+            padding: 35px;
+            border-radius: 15px;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background: white;
+            color: #9641eb;
+            padding: 20px 35px;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-8px);
+        }
+
+        footer {
+            background: rgba(0,0,0,0.3);
+            text-align: center;
+            padding: 20px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+
+            .home-content {
+                padding: 30px 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Sathiya.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="home" id="home">
+        <div class="home-content">
+
+            <h1>Hello, I'm <span>Sathiya</span></h1>
+
+            <p>Welcome to My Personal Portfolio</p>
+
+            <p>I am a Student</p>
+
+            <a href="#about" class="btn">Explore More</a>
+
+        </div>
+    </div>
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-box">
+            <h3>Hi, I'm Sathiya!</h3>
+
+            <p>
+                I am a student who is passionate about
+                learning new things and improving my skills.
+                I am interested in technology, web design,
+                and creating creative projects.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Learning</div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="about-box">
+            <h3>Let's Connect!</h3>
+            <p>Name: Sathiya</p>
+            <p>Profession: Student</p>
+            <p>Email: Add your email here</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Sathiya | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sathiya - Computer Science Student and Web Developer Portfolio">
+    <title>Sathiya | Portfolio</title>
+    <link rel="stylesheet" href="css\style.css">  ">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Sathiya<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+           <li><a href="#background">purple</a></li>
+           <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="themeToggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Sathiya</span></h1>
+            <h2>I'm a <span id="typing"></span></h2>
+            <p>
+                Passionate Computer Science student interested in
+                web development, programming, and creating beautiful websites.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-image reveal">
+            <div class="image-circle">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+            <div class="floating-card">💻 Web Developer</div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-content reveal">
+            <div class="about-icon"><i class="fas fa-user-graduate"></i></div>
+            <div>
+                <h3>I'm Sathiya</h3>
+                <p>
+                    I am a Computer Science student passionate about technology
+                    and web development. I enjoy learning new programming
+                    languages, building creative websites, and improving
+                    my technical skills. My goal is to become a professional
+                    developer and create useful digital experiences.
+                </p>
+                <div class="stats">
+                    <div><h3>2+</h3><p>Years Experience</p></div>
+                    <div><h3>CS</h3><p>Department</p></div>
+                    <div><h3>100%</h3><p>Passion</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <p class="section-subtitle">Technologies I work with</p>
+
+        <div class="skills-grid">
+            <div class="skill-card reveal"><i class="fab fa-html5"></i><h3>HTML5</h3><div class="progress"><span style="--level:90%"></span></div></div>
+            <div class="skill-card reveal"><i class="fab fa-css3-alt"></i><h3>CSS3</h3><div class="progress"><span style="--level:85%"></span></div></div>
+            <div class="skill-card reveal"><i class="fab fa-js"></i><h3>JavaScript</h3><div class="progress"><span style="--level:75%"></span></div></div>
+            <div class="skill-card reveal"><i class="fab fa-react"></i><h3>React</h3><div class="progress"><span style="--level:65%"></span></div></div>
+            <div class="skill-card reveal"><i class="fab fa-python"></i><h3>Python</h3><div class="progress"><span style="--level:80%"></span></div></div>
+            <div class="skill-card reveal"><i class="fab fa-github"></i><h3>Git & GitHub</h3><div class="progress"><span style="--level:70%"></span></div></div>
+        </div>
+        <p class="skill-note">Skill percentages are illustrative. Update them to reflect your actual proficiency.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <p class="section-subtitle">Some of my creative work</p>
+
+        <div class="projects-grid">
+            <article class="project-card reveal">
+                <div class="project-image"><i class="fas fa-laptop-code"></i></div>
+                <div class="project-info">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive and interactive personal website built using HTML, CSS, and JavaScript.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-image"><i class="fas fa-globe"></i></div>
+                <div class="project-info">
+                    <h3>Web Development Project</h3>
+                    <p>A creative website concept featuring a clean layout and responsive design.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <h2 class="section-title">My <span>Education</span></h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>Computer Science</span>
+                    <h3>Computer Science Student</h3>
+                    <p>Currently pursuing studies in Computer Science and learning programming, software development, and web technologies.</p>
+                    <small>College name and year can be added here.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+        <h2 class="section-title">My <span>Experience</span></h2>
+        <div class="experience-card reveal">
+            <i class="fas fa-briefcase"></i>
+            <h3>2+ Years of Learning & Practice</h3>
+            <p>
+                Developing practical skills in web development, programming,
+                and building websites. Continuously learning new technologies
+                and working on creative projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="section-subtitle">Let's connect and create something amazing!</p>
+
+        <div class="contact-container">
+            <div class="contact-info reveal">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-envelope"></i> sathiyasp76@gmail.com</p>
+                <a class="email-link" href="mailto:sathiyasp76@gmail.com">Send me an email</a>
+            </div>
+
+            <form id="contactForm" class="contact-form reveal">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <input type="text" id="subject" placeholder="Subject" required>
+                <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Sathiya. All Rights Reserved.</p>
+    <a href="#home"><i class="fas fa-arrow-up"></i> Back to Top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
