@@ -1,0 +1,637 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sathiya | My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 1;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #def5d6;
+            color: white;
+        }
+
+        /* Navigation */
+        header {
+            background: #a68af8;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: rgb(243, 182, 182);
+            font-size: 28px;
+        }
+
+        .logo span,
+        footer span {
+            color: #cfaef3;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: rgb(209, 236, 252);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d6baf5;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 60px 10%;
+            gap: 40px;
+            background: radial-gradient(circle at 80% 40%, #b7f7f7, #b2fad3 60%);
+        }
+
+        .hero-content {
+            max-width: 600px;
+            animation: slideLeft 1s ease;
+        }
+
+        .welcome {
+            color: #eefaab;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span,
+        .section-title span {
+            color: #dcc4f7;
+        }
+
+        .hero h2 {
+            font-size: 22px;
+            color: #22064d;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #c5bdd2;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #e3f5a1, #daacf5);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 25px #eef89580;
+        }
+
+        .btn.outline {
+            background: transparent;
+            border: 1px solid #e1e44ae3;
+        }
+
+        /* Profile Circle */
+        .profile-circle {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ececc5, #d18aff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 50px #dfd1ee80;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .profile-text {
+            font-size: 130px;
+            font-weight: 800;
+            color: white;
+        }
+
+        /* Common Section */
+        .section {
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 45px;
+        }
+
+        /* About */
+        .about-content {
+            display: flex;
+            justify-content: center;
+        }
+
+        .about-card {
+            max-width: 750px;
+            background: #2e1e55;
+            border: 1px solid #aa5cf7;
+            padding: 35px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .about-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px #cea5fa30;
+        }
+
+        .about-card h3 {
+            color: #c18aff;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .about-card p {
+            color: #c5bdd2;
+            line-height: 2;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: #bdfc76;
+            border: 1px solid #ebfdc0;
+            padding: 35px 20px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            background: #321454;
+            transform: translateY(-8px);
+        }
+
+        .skill-card h3 {
+            color: #c18aff;
+            margin-bottom: 10px;
+        }
+
+        .skill-card p {
+            color: #c5bdd2;
+            font-size: 14px;
+        }
+
+        /* Projects */
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #a889f0;
+            border: 1px solid #49286b;
+            padding: 30px 20px;
+            border-radius: 18px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px #c595f840;
+        }
+
+        .project-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            color: #c18aff;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #c5bdd2;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .project-card a {
+            color: #d18aff;
+            text-decoration: none;
+        }
+
+        /* Education */
+        .education-card {
+            max-width: 600px;
+            margin: auto;
+            padding: 35px;
+            background: #171027;
+            border-left: 4px solid #b46cff;
+            border-radius: 15px;
+            text-align: left;
+        }
+
+        .education-card h3 {
+            color: #c18aff;
+            margin-bottom: 15px;
+        }
+
+        .education-card p {
+            color: #c5bdd2;
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        .contact-description {
+            color: #c5bdd2;
+            margin-bottom: 30px;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            background: #171027;
+            border: 1px solid #49286b;
+            border-radius: 10px;
+            color: white;
+            outline: none;
+            font-family: inherit;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #b46cff;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .contact-form button {
+            align-self: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #110b23;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        footer h3 {
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            color: #aaa0b8;
+            margin: 8px;
+            font-size: 13px;
+        }
+
+        .top-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: #c18aff;
+            text-decoration: none;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .skills-container,
+            .projects-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 650px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero h2 {
+                font-size: 18px;
+            }
+
+            .profile-circle {
+                width: 200px;
+                height: 200px;
+            }
+
+            .profile-text {
+                font-size: 95px;
+            }
+
+            .skills-container,
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 65px 7%;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Sathiya<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Sathiya</span></h1>
+
+            <h2>Student & Aspiring Web Developer</h2>
+
+            <p>
+                I'm a passionate student who loves learning new technologies,
+                creating beautiful websites and exploring creative ideas.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">
+                <div class="profile-text">S</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <div class="about-card">
+                <h3>Who Am I?</h3>
+                <p>
+                    Hello! I'm Sathiya, a student who is interested in
+                    technology, web development and creative designing.
+
+                    I enjoy learning HTML, CSS and programming.
+                    My goal is to improve my technical skills,
+                    develop creative projects and become a successful
+                    professional in the technology field.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS3</h3>
+                <p>Web Designing</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming Language</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Communication</h3>
+                <p>Teamwork</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Creativity</h3>
+                <p>Creative Thinking</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website created using HTML and CSS
+                    to showcase my skills and achievements.
+                </p>
+                <a href="#home">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🎨</div>
+                <h3>Landing Page</h3>
+                <p>
+                    A modern and attractive landing page
+                    with creative layouts and colors.
+                </p>
+                <a href="#projects">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">📚</div>
+                <h3>Student Management</h3>
+                <p>
+                    A sample student management interface
+                    designed for educational purposes.
+                </p>
+                <a href="#projects">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>🎓 Student</h3>
+            <p>Currently pursuing my education.</p>
+            <p>Interested in technology and web development.</p>
+            <p>Academic Year: Add Your Year</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="contact-description">
+            Have a project idea or want to connect?
+            Feel free to contact me!
+        </p>
+
+        <form class="contact-form"
+              action="mailto:your-email@example.com"
+              method="post"
+              enctype="text/plain">
+
+            <input type="text" name="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" name="email"
+                   placeholder="Your Email" required>
+
+            <input type="text" name="subject"
+                   placeholder="Subject" required>
+
+            <textarea name="message"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Sathiya<span>.</span></h3>
+        <p>Designed with ❤️ by Sathiya</p>
+        <p>© 2026 Sathiya. All Rights Reserved.</p>
+        <a href="#home" class="top-link">Back to Top ↑</a>
+    </footer>
+
+</body>
+</html>

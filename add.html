@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sathiya | My Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b0618;
+    color: white;
+}
+
+/* Navbar */
+
+header {
+    background: #110b23;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+.logo span {
+    color: #b46cff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #b46cff;
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+    background: radial-gradient(
+        circle at 80% 40%,
+        #321454,
+        #0b0618 60%
+    );
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.welcome {
+    color: #c18aff;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #b46cff;
+}
+
+.hero h2 {
+    font-size: 22px;
+    color: #d1b3ff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #c5bdd2;
+    line-height: 1.8;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: linear-gradient(
+        90deg, #873bdb, #bd6aff
+    );
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px #a44cff80;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 1px solid #b46cff;
+}
+
+/* Profile Image */
+
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #b46cff;
+    box-shadow: 0 0 50px #a64dff80;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* About Section */
+
+.section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #b46cff;
+}
+
+.about-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: #171027;
+    border: 1px solid #49286b;
+    border-radius: 20px;
+}
+
+.about-card h3 {
+    color: #c18aff;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #c5bdd2;
+    line-height: 2;
+}
+
+/* Skills */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: #171027;
+    border: 1px solid #49286b;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: #321454;
+}
+
+.skill-card h3 {
+    color: #c18aff;
+}
+
+/* Contact */
+
+.contact-description {
+    color: #c5bdd2;
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    background: #171027;
+    border: 1px solid #49286b;
+    border-radius: 10px;
+    color: white;
+    font-family: inherit;
+}
+
+.contact-form button {
+    cursor: pointer;
+    border: none;
+    align-self: center;
+}
+
+/* Footer */
+
+footer {
+    background: #110b23;
+    text-align: center;
+    padding: 30px;
+}
+
+footer span {
+    color: #b46cff;
+}
+
+/* Animation */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<header>
+<nav class="navbar">
+
+    <h2 class="logo">Sathiya<span>.</span></h2>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+</header>
+
+<!-- Home Section -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Sathiya</span></h1>
+
+        <h2>Student & Web Developer</h2>
+
+        <p>
+            Hello! I'm Sathiya. I'm a student who loves
+            learning new technologies, creating beautiful
+            websites and exploring creative ideas.
+            My dream is to become a successful professional.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#about" class="btn">
+                About Me
+            </a>
+
+            <a href="#contact" class="btn outline">
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Profile Image -->
+
+    <div class="hero-image">
+
+        <img src="icon9.jpeg"
+             alt="Sathiya Profile Photo">
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+
+<section class="section" id="about">
+
+    <h2 class="section-title">
+        About <span>Me</span>
+    </h2>
+
+    <div class="about-card">
+
+        <h3>Who Am I?</h3>
+
+        <p>
+            My name is Sathiya. I am a student.
+            I am interested in technology, web development
+            and creative designing.
+
+            I enjoy learning HTML, CSS and JavaScript.
+            I always try to improve my knowledge and skills.
+
+            My goal is to become a successful person
+            in the technology field.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+
+<section class="section" id="skills">
+
+    <h2 class="section-title">
+        My <span>Skills</span>
+    </h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web Designing</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Programming</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section class="section" id="contact">
+
+    <h2 class="section-title">
+        Contact <span>Me</span>
+    </h2>
+
+    <p class="contact-description">
+        Feel free to contact me!
+    </p>
+
+    <form class="contact-form"
+          action="mailto:your-email@example.com"
+          method="post"
+          enctype="text/plain">
+
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               required>
+
+        <textarea name="message"
+                  placeholder="Your Message"
+                  rows="5"
+                  required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h3>Sathiya<span>.</span></h3>
+
+    <p>Designed with ❤️ by Sathiya</p>
+
+    <p>© 2026 Sathiya. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
